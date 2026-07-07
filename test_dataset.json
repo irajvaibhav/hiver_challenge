@@ -1,0 +1,62 @@
+[
+    {
+        "id": "test_1",
+        "category": "billing",
+        "subject": "Pricing for a team of 15",
+        "query": "Hello, we are evaluating Hiver for 15 support agents. What are your pricing plans? Do you have annual billing discounts?",
+        "reference_reply": "Hi there! Our plans are Lite ($15/user/month) and Pro ($39/user/month) billed annually. Opting for annual billing gets you a 20% discount compared to monthly. Let me know if you'd like a custom demo for your team of 15!",
+        "eval_criteria": [
+            "mention Lite plan is $15/user/month",
+            "mention Pro plan is $39/user/month",
+            "state annual billing discount of 20%"
+        ]
+    },
+    {
+        "id": "test_2",
+        "category": "billing",
+        "subject": "Cancel and refund request",
+        "query": "Hi, I signed up for a paid Hiver account 3 days ago. It turns out we don't need it. Can I cancel and get my money back?",
+        "reference_reply": "Hi. I'm sorry Hiver didn't work out. Since you subscribed 3 days ago, you are fully covered by our 14-day refund guarantee. I have cancelled your account and processed a full refund, which should show up in 5-10 business days.",
+        "eval_criteria": [
+            "acknowledge cancellation or refund request",
+            "mention the 14-day money-back guarantee/refund policy",
+            "state refund processing time is 5-10 business days"
+        ]
+    },
+    {
+        "id": "test_3",
+        "category": "sync_issue",
+        "subject": "New employee cannot see the support inbox",
+        "query": "Hello support, we just added a new support person. She logged in, but the support@ shared inbox is not showing up in her Gmail. What do we do?",
+        "reference_reply": "Hi there. Please verify that this user has been added to the support@ shared inbox in the Hiver Admin Console. If she is added, please ask her to refresh her Gmail tab or reinstall the Hiver extension.",
+        "eval_criteria": [
+            "suggest verifying user is added to the shared inbox in Hiver Admin Console",
+            "suggest refreshing/reloading Gmail",
+            "suggest reinstalling or checking the Hiver extension"
+        ]
+    },
+    {
+        "id": "test_4",
+        "category": "feature_request",
+        "subject": "Can we send automated replies at night?",
+        "query": "Hi team, we get a lot of emails at night. Can Hiver auto-respond to them telling customers we will reply in the morning?",
+        "reference_reply": "Hi. Yes, Hiver supports auto-responders. You can configure these in Shared Inbox Settings -> Auto-responders. You can write your custom message and define your working hours so it only triggers during off-hours.",
+        "eval_criteria": [
+            "confirm Hiver supports auto-responders",
+            "direct the user to Shared Inbox Settings -> Auto-responders",
+            "explain configuring business hours/off-hours templates"
+        ]
+    },
+    {
+        "id": "test_5",
+        "category": "collision",
+        "subject": "Prevent duplicate replies",
+        "query": "Hi! We are having issues with agents replying to the same email at the same time. Does Hiver show if someone else is already typing a reply?",
+        "reference_reply": "Hello. Yes, Hiver has a Collision Detection feature. When an agent opens or drafts a reply, a warning notification appears in other agents' Gmail panels. Check your settings to make sure Collision Alerts are turned on.",
+        "eval_criteria": [
+            "mention Collision Detection / Collision Alerts",
+            "explain that a warning shows when another agent is writing a reply",
+            "suggest checking or enabling this in settings"
+        ]
+    }
+]
